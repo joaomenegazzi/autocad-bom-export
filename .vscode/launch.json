@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+          "name": "Rodar AutoCAD com script",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "C:\\Program Files\\Autodesk\\AutoCAD 2023\\acad.exe",
+      "args": [
+        "/b",
+        "${workspaceFolder}\\tools\\dev.scr"
+      ],
+      "preLaunchTask": "build"
+    }
+  ]
+}
+

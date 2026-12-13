@@ -1,0 +1,4 @@
+._NETLOAD
+"${PROJECTDIR}\deploy\AutocadBomExport.dll"
+; Para já rodar o comando após carregar, descomente a linha abaixo:
+;BOMEXPORT_UI

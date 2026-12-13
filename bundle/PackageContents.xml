@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage
+  SchemaVersion="1.0"
+  Name="AutocadBomExport"
+  AppVersion="1.0"
+  Description="Leitura de blocos e geração da lista de materiais (CSV, Excel e PDF)"
+  Author="João Pedro dos Santos Menegazzi"
+  ProductCode="{91985D3F-DC59-4FCC-BDFE-6D94C973EA77}">
+  
+  <CompanyDetails Name="João Pedro dos Santos Menegazzi" Url="https://joaomenegazzi.github.io" />
+
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD|AutoCAD*" SeriesMin="R24.0" SeriesMax="R25.1" />
+    <ComponentEntry
+      AppName="AutocadBomExport"
+      ModuleName="./Contents/Win64/AutocadBomExport.dll"
+      LoadOnAutoCADStartup="True" />
+  </Components>
+</ApplicationPackage>

@@ -1,0 +1,9 @@
+bin/
+obj/
+deploy/
+.vs/
+*.user
+*.db
+*.dll
+*.rar
+*.zip
